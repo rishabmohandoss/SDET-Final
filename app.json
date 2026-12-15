@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "tripsmart-app",
-    "slug": "tripsmart-app",
+    "name": "TripSmart",
+    "slug": "tripsmart",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,6 +20,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image"
+    ],
+    "scheme": "tripsmart"
   }
 }
